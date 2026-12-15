@@ -6,13 +6,6 @@ This repository contains a collection of Python exercises and small applications
 - Python 3
 - Optional packages used by individual projects:
 
-Install optional packages with:
-
-```bash
-python3 -m pip install pytest playwright colorgram.py
-python3 -m playwright install
-```
-
 Run a project from its directory:
 
 ```bash
