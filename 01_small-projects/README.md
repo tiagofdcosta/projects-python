@@ -1,6 +1,6 @@
 # Python Projects
 
-This repository contains a collection of Python exercises and small applications. The projects cover basic Python syntax, programming logic and object-oriented programming
+This repository contains a collection of Python exercises and small applications. The projects cover basic Python syntax and programming logic.
 
 ## Requirements
 
