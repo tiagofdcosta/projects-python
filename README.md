@@ -1,16 +1,11 @@
 # Python Projects
 
 This repository contains a collection of Python exercises and small applications. The projects cover basic Python syntax, programming logic and object-oriented programming
+
 ## Requirements
 
 - Python 3
 - Optional packages used by individual projects:
-
-Run a project from its directory:
-
-```bash
-python3 "01_Small Projects/01_bill_calculator.py"
-```
 
 ## Small Python Projects
 
