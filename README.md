@@ -27,6 +27,5 @@ This repository contains a collection of Python exercises and small applications
 | `14_blackjack.py` | A console Blackjack game with card dealing, scoring, hit/pass choices, and a computer dealer. |
 | `15_number_guessing_game.py` | A number-guessing game with easy and hard difficulty levels. |
 | `16_higher_lower/higher_lower.py` | A follower-count guessing game that compares two accounts and keeps the player's score. |
-| `16_higher_lower/data_higher_lower.py` | Supplies the account names, descriptions, countries, and follower counts used by the Higher or Lower game. |
 | `17_coffee_machine.py` | A procedural coffee-machine simulation with a menu, resource checks, coin processing, change, and reports. |
 
