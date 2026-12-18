@@ -18,4 +18,3 @@ Requires Python 3 with graphical support for `turtle`. From this folder, run:
 python3 hirst_painting.py
 ```
 
-Click the window to close it.
