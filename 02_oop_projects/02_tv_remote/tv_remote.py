@@ -1,14 +1,4 @@
-class ComandoTv:                    # ComandoTv = nome de classe                
-   
-    # Caracteristicas:
-    #     - cor
-    #     - tamanho
-    #     - marca
-    # Metodos:
-    #     - ligar
-    #     - desligar
-    #     - mudar_canal
-    #     - mudar_volume
+class ComandoTv:                    
 
     # Exemmplo de classe com atributos e metodos
     def __init__(self, cor, tamanho, marca):                     # __init__ = metodo para inicializar a classe      # self = referencia a instancia da classe
