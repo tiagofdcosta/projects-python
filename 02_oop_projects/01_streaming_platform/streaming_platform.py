@@ -1,5 +1,3 @@
-
-
 class Clientes:
     def __init__(self, nome, email, plano):
         self.nome = nome
