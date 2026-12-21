@@ -133,16 +133,3 @@ Money: €0
 
 Resource reports show remaining inventory. The money report shows cumulative accepted profit, not the coins currently held for a transaction.
 
-## Design Notes
-
-The program is intentionally small and educational, but there are a few areas an experienced implementation would improve:
-
-- Validate unknown menu entries before calling resource and payment methods.
-- Separate input parsing and prompting from domain logic.
-- Validate numeric coin input and handle `EOFError` or `KeyboardInterrupt`.
-- Use a `Decimal` or integer minor-currency units for exact monetary calculations.
-- Replace display-only string prompting with more structured menu or data APIs.
-- Define a machine state or service class instead of keeping loop state in the entry module.
-- Add unit tests for ingredient shortages, exact payment, insufficient payment, change, and refund behavior.
-
-These changes would preserve the current responsibilities while making the program safer and easier to extend.
